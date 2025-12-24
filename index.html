@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محرر الأكواد الاحترافي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <div class="header-bar">
+        <div class="logo">CodeEditor 🚀</div>
+        <div class="controls">
+            <button id="download-btn" class="btn-download">تحميل الملفات 📁</button>
+            <button id="toggle-btn" class="btn-toggle">إخفاء/إظهار</button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="editors" id="editors-container">
+            <div class="editor-box">
+                <div class="label html-label">index.html</div>
+                <textarea id="html-code" placeholder="<h1>أهلاً عمي</h1>" spellcheck="false"></textarea>
+            </div>
+            <div class="editor-box">
+                <div class="label css-label">style.css</div>
+                <textarea id="css-code" placeholder="h1 { color: red; }" spellcheck="false"></textarea>
+            </div>
+            <div class="editor-box">
+                <div class="label js-label">script.js</div>
+                <textarea id="js-code" placeholder="console.log('مرحباً');" spellcheck="false"></textarea>
+            </div>
+        </div>
+
+        <div class="output-container">
+            <div class="label-output">النتيجة المباشرة</div>
+            <iframe id="output-screen"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+﻿* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #060606; color: white; font-family: 'Segoe UI', sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+/* الشريط العلوي */
+.header-bar { background: #131417; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; }
+.controls { display: flex; gap: 10px; }
+button { padding: 8px 18px; border-radius: 6px; border: none; cursor: pointer; font-weight: bold; transition: 0.3s; }
+.btn-download { background: #47cf73; color: #000; }
+.btn-download:hover { background: #3eb665; transform: translateY(-2px); }
+.btn-toggle { background: #444857; color: white; }
+
+/* منطقة المحررات */
+.main-content { display: flex; flex-direction: column; flex: 1; }
+.editors { display: flex; height: 35%; background: #131417; direction: ltr; transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.editors.hidden { height: 0; opacity: 0; pointer-events: none; }
+.editor-box { flex: 1; display: flex; flex-direction: column; border-right: 1px solid #2d2d2d; }
+.label { padding: 6px 15px; font-size: 11px; font-weight: bold; background: #1d1e22; color: #9b9dad; }
+.html-label { border-top: 3px solid #ff3c41; }
+.css-label { border-top: 3px solid #0ebeff; }
+.js-label { border-top: 3px solid #fcd000; }
+textarea { flex: 1; background: #1d1e22; color: #fff; border: none; padding: 15px; resize: none; outline: none; font-family: 'Consolas', monospace; font-size: 14px; }
+
+/* التنبيه الأنيق (Toast) */
+.toast-container { position: fixed; top: 20px; right: 20px; z-index: 1000; }
+.toast { background: #ff3c41; color: white; padding: 12px 25px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); animation: slideIn 0.5s ease forwards; font-weight: bold; }
+@keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+.toast.hide { animation: slideOut 0.5s ease forwards; }
+@keyframes slideOut { to { transform: translateX(100%); opacity: 0; } }
+
+/* منطقة النتيجة */
+.output-container { flex: 1; background: white; display: flex; flex-direction: column; }
+.label-output { background: #f3f3f3; color: #333; padding: 5px; font-size: 12px; text-align: center; }
+iframe { flex: 1; border: none; }
